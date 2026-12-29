@@ -1,16 +1,15 @@
-## Hi there 👋
+# Sudhanshu Gautam
 
-<!--
-**gautambetu540-droid/gautambetu540-droid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Recruiter at Orrica Edge** · Web projects in TypeScript and Next.js
 
-Here are some ideas to get you started:
+From recruitment tools to creative portfolios.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+
+- [Orrica Edge Resume Builder](https://github.com/gautambetu540-droid/orrica-edge-resume-builder) — AI resume builder
+- [Orrica Edge Homepage](https://github.com/gautambetu540-droid/orrica-edge-homepage) — recruitment platform homepage
+- [Creative Kirat](https://github.com/gautambetu540-droid/creativekirat) — animated SEO portfolio in Next.js and TypeScript
+
+## Connect
+
+[Orrica Edge](https://orricaedge.com) · [LinkedIn](https://www.linkedin.com/in/sudhanshu2608)
